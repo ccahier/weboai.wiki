@@ -18,7 +18,7 @@ Weboai est donc :
 * Implémentation de la spécification pour la transformation et la publication des notices.
 
 
-Solutions techniques
+# Solutions techniques
 
 * Relax-NG et Schématron pour les schéma et la validation ;
 * Sitemaps / XML pour la déclaration des corpus et l’alimentation automatique de la base ;
