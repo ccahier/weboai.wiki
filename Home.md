@@ -6,9 +6,9 @@ Ce logiciel est développé dans le contexte du <a href="http://www.cnrs.fr/insh
 
 * <a href="http://weboai.cahier.huma-num.fr/">Installation weboai pour le consortium CAHIER</a>
 * <a href="http://weboai.cahier.huma-num.fr/pmh?verb=ListSets">Seveur OAI CAHIER</a>
+<!--
 * <a href="http://www.rechercheisidore.fr/annuaire/source/?collection=10670/3.z6vjjb">Isidore, moissonneur OAI</a>
-
-
+-->
 
 ## Documentation
 
