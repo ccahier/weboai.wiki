@@ -1,5 +1,3 @@
-# Objectif
-
 Valoriser les corpus d’auteurs numériques des partenaires CAHIER :
 
 * sur le portail du consortium ;
